@@ -9,6 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
+    /* Faint mountain background */
+  body::before {
+    content:""; position:fixed; left:-4vw; bottom:0;
+    width:min(85vw,760px); aspect-ratio:2/1;       /* size */
+    z-index:-1; pointer-events:none;
+    background:var(--accent); opacity:0.07;        /* color and faintness */
+    -webkit-mask:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'><path d='M0 100L55 35L100 100Z'/><path fill-rule='evenodd' d='M40 100L120 8L200 100ZM120 17L138 38L129 34L121 42L112 34L102 38Z'/></svg>") center/contain no-repeat;
+    mask:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'><path d='M0 100L55 35L100 100Z'/><path fill-rule='evenodd' d='M40 100L120 8L200 100ZM120 17L138 38L129 34L121 42L112 34L102 38Z'/></svg>") center/contain no-repeat;
+  }
   /* Change these colors to restyle the whole site */
   :root { --bg:#faf7f2; --text:#1d2327; --muted:#525b61; --line:#e2dbd0; --card:#ffffff; --accent:#0d6466; --on-accent:#ffffff; --soft:#e3efec; }
   @media (prefers-color-scheme: dark) {
