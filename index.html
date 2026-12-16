@@ -34,6 +34,27 @@
   header p { font-size:1.25rem; color:var(--muted); max-width:620px; }
   .button { display:inline-block; margin:28px 12px 0 0; padding:11px 22px; border:2px solid var(--accent); border-radius:6px; text-decoration:none; font-weight:600; }
   .button.primary { background:var(--accent); color:var(--on-accent); }
+
+   /* Button states */
+  :root { --primary-hover:#094a4c; --primary-active:#063537; --outline-active:#cbe2de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --primary-hover:#93ded5; --primary-active:#52b5aa; --outline-active:#2a4542; }
+  }
+  .button { transition:background-color .2s, border-color .2s, transform .2s, box-shadow .2s; }
+
+  /* Outlined button: Resume, LinkedIn */
+  .button:hover { background:var(--soft); color:var(--accent); transform:translateY(-2px); box-shadow:0 6px 16px rgba(0,0,0,.14); }
+  .button:active { background:var(--outline-active); transform:translateY(0); box-shadow:none; }
+
+  /* Filled button: See my work, Email me */
+  .button.primary:hover { background:var(--primary-hover); border-color:var(--primary-hover); color:var(--on-accent); }
+  .button.primary:active { background:var(--primary-active); border-color:var(--primary-active); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button { transition:none; }
+    .button:hover, .button:active { transform:none; }
+  }
+  
   .stats { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); margin-top:56px; }
   .stat { background:var(--soft); border-radius:10px; padding:18px 20px; }
   .stat b { display:block; font-size:2.2rem; line-height:1.2; color:var(--accent); }
