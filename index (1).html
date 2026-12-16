@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danielle DeSalvio | Instructional Designer</title>
+<meta name="description" content="Instructional designer in Bellingham, Washington, building interactive, accessible web and mobile learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Change these colors to restyle the whole site */
+  :root { --bg:#faf7f2; --text:#1d2327; --muted:#525b61; --line:#e2dbd0; --card:#ffffff; --accent:#0d6466; --on-accent:#ffffff; --soft:#e3efec; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12181a; --text:#eef1f0; --muted:#a9b4b6; --line:#2b3538; --card:#19211f; --accent:#6fcfc4; --on-accent:#0c1a19; --soft:#1d302e; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  body { background:var(--bg); color:var(--text); font:18px/1.6 "Source Sans 3",system-ui,sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+  h1,h2,h3,.name,.stat b { font-family:Oswald,"Arial Narrow",sans-serif; font-weight:600; }
+  a { color:var(--accent); }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .skip { position:absolute; left:-9999px; }
+  .skip:focus { left:12px; top:12px; background:var(--card); padding:8px 12px; }
+  nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:24px 0; }
+  .name { text-transform:uppercase; letter-spacing:0.04em; font-size:1.25rem; }
+  nav a { color:var(--muted); text-decoration:none; margin-right:20px; font-weight:600; }
+  nav a:hover { color:var(--accent); }
+  header { padding:64px 0; }
+  h1 { font-size:clamp(2.4rem,7.5vw,4.4rem); line-height:1.08; max-width:760px; margin-bottom:20px; }
+  h1 em { font-style:normal; color:var(--accent); }
+  header p { font-size:1.25rem; color:var(--muted); max-width:620px; }
+  .button { display:inline-block; margin:28px 12px 0 0; padding:11px 22px; border:2px solid var(--accent); border-radius:6px; text-decoration:none; font-weight:600; }
+  .button.primary { background:var(--accent); color:var(--on-accent); }
+  .stats { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); margin-top:56px; }
+  .stat { background:var(--soft); border-radius:10px; padding:18px 20px; }
+  .stat b { display:block; font-size:2.2rem; line-height:1.2; color:var(--accent); }
+  section { padding:56px 0; border-top:1px solid var(--line); }
+  h2 { font-size:1.9rem; text-transform:uppercase; letter-spacing:0.03em; margin-bottom:28px; }
+  h3 { font-size:1.35rem; line-height:1.3; margin-bottom:8px; }
+  .case { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-bottom:24px; }
+  .case img { display:block; width:100%; height:auto; border-bottom:1px solid var(--line); }
+  .case div { padding:28px; }
+  .case p { margin-bottom:12px; max-width:700px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin-top:16px; }
+  .tags li { border:1px solid var(--line); border-radius:999px; padding:2px 12px; font-size:0.9rem; color:var(--muted); }
+  .job { margin-bottom:28px; }
+  .job p, .job span { color:var(--muted); }
+  .cols { display:grid; gap:32px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .cols ul { padding-left:20px; }
+  footer { padding:32px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:0.95rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+  <nav aria-label="Main">
+    <span class="name">Danielle DeSalvio</span>
+    <div>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <header>
+    <h1>Instructional designer who <em>builds what she designs.</em></h1>
+    <p>Six years creating interactive web and mobile learning experiences at ExpertVoice, from first concept to working HTML, CSS and JavaScript.</p>
+    <a class="button primary" href="#work">See my work</a>
+    <a class="button" href="resume.pdf">Resume (PDF)</a>
+    <div class="stats">
+      <div class="stat"><b>50+</b>brands designed and developed for</div>
+      <div class="stat"><b>2025</b>hackathon win for an audio-based learning concept</div>
+      <div class="stat"><b>WCAG</b>accessible design built into my skill set</div>
+    </div>
+  </header>
+
+  <section id="work">
+    <h2>Selected work</h2>
+
+    <!-- To add a picture to a case study, make a folder called "images" and upload a file
+         with the name shown in that case's <img> line. Until then nothing shows. -->
+
+    <article class="case">
+      <img src="images/brands.png" alt="Screens from an interactive brand learning experience" onerror="this.remove()">
+      <div>
+        <h3>Interactive product learning for 50+ brands</h3>
+        <p>Brands on ExpertVoice each had their own educational content needs. I independently designed and developed interactive learning experiences for web and mobile app, often running several projects on the same timeline.</p>
+        <p>Clients included Free Fly Apparel, Vibram, Helly Hansen, Gregory, Sea to Summit, JOOLA and Zeiss.</p>
+        <p><strong>Result:</strong> Client trust that led to contract renewals and upsells, with over $240,000 in revenue from completed projects between January and August 2026.</p>
+        <ul class="tags"><li>Interactive design</li><li>Photoshop</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      </div>
+    </article>
+
+    <article class="case">
+      <img src="images/audio.png" alt="Prototype of an audio-based learning concept" onerror="this.remove()">
+      <div>
+        <h3>Audio-based learning and AI prototyping</h3>
+        <p>As part of ongoing AI research and experimentation, I developed an audio-based learning concept that won an internal 2025 hackathon.</p>
+        <p>I built rapid prototypes with FigmaMake and Claude and translated concepts into scalable content products, which expanded sales offerings and opened new revenue streams.</p>
+        <ul class="tags"><li>Rapid prototyping</li><li>FigmaMake</li><li>Claude</li></ul>
+      </div>
+    </article>
+
+    <article class="case">
+      <img src="images/athletes.png" alt="Web article design featuring Paralympic athletes" onerror="this.remove()">
+      <div>
+        <h3>Inclusive storytelling with Paralympic athletes</h3>
+        <p>I proposed, produced and designed new content featuring Paralympic athletes who were also ExpertVoice users, bringing inclusive storytelling to the front of our web article design.</p>
+        <ul class="tags"><li>Content design</li><li>Production</li><li>Inclusive design</li></ul>
+      </div>
+    </article>
+
+    <article class="case">
+      <img src="images/ai-guide.png" alt="Layout of an AI workflow guide" onerror="this.remove()">
+      <div>
+        <h3>An AI guide for the design team</h3>
+        <p>I created internal documentation covering AI best practices, ethics, tool setup and how to fit AI into each stage of the design process.</p>
+        <ul class="tags"><li>Documentation</li><li>Enablement</li><li>Responsible AI</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Interactive Instructional Designer, ExpertVoice</h3>
+      <span>Remote · 2020 to August 2026</span>
+      <p>Awarded "Most Creative Designs" in 2021, Q2 2023, and Q1 and Q2 2025. Won 2026 design competitions for marketing email layouts.</p>
+    </div>
+    <div class="job">
+      <h3>UX Designer and Frontend Developer, Blueroof360</h3>
+      <span>Utah · 2017 to 2019</span>
+      <p>Took real estate client websites from Figma mockups to launch, built templates adopted by thousands of clients, and trained new design staff.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills and education</h2>
+    <div class="cols">
+      <div>
+        <h3>Design</h3>
+        <p>Adobe Creative Suite, Figma, wireframing, prototyping, user flows, responsive design, accessible design (WCAG)</p>
+      </div>
+      <div>
+        <h3>Build and AI</h3>
+        <p>HTML, CSS, JavaScript, VS Code, GitHub, Claude, FigmaMake, ChatGPT, Lovable</p>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <p>B.A. Marketing and Visual Digital Design, Westminster University, Utah</p>
+        <p>Design and Accessibility Summit, CreativePro Network (scholarship, 2024)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's talk</h2>
+    <p>I'm in Bellingham, Washington, and looking for instructional and educational design work.</p>
+    <a class="button primary" href="mailto:danidesalvio@gmail.com">Email me</a>
+    <a class="button" href="https://www.linkedin.com/in/dani-desalvio/">LinkedIn</a>
+  </section>
+  </main>
+
+  <footer>© 2026 Danielle DeSalvio</footer>
+</div>
+</body>
+</html>
